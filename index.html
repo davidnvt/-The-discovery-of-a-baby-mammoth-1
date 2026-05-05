@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>IELTS Reading: Baby Mammoth Discovery | Full Vocabulary Highlight</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --bg-body: #f0f4fa;
+      --text-primary: #1a2c3e;
+      --accent: #2c6e5c;
+      --b1-color: #e6b422;
+      --b2-color: #2c9c6e;
+      --c1-color: #d45c8c;
+      --c2-color: #9b59b6;
+      --border-light: #e9edf2;
+    }
+    body { font-family: 'Inter', sans-serif; background: #eef2f9; height: 100vh; overflow: hidden; font-size: 0.8rem; color: #1e2f3c; }
+    .dashboard { display: flex; height: 100%; width: 100%; }
+    .reading-section { width: 50%; background: #fff; overflow-y: auto; padding: 1.6rem 1.8rem; border-right: 1px solid var(--border-light); }
+    .quiz-section { width: 50%; background: #f8fafd; overflow-y: auto; padding: 1.6rem 1.5rem; }
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #e9ecef; border-radius: 10px; }
+    ::-webkit-scrollbar-thumb { background: #b9c4cf; border-radius: 10px; }
+    h1 { font-family: 'Merriweather', serif; font-size: 1.5rem; font-weight: 700; background: linear-gradient(135deg, #1f3b4c, #2c5a6e); background-clip: text; -webkit-background-clip: text; color: transparent; margin-bottom: 0.4rem; }
+    .brand-link { display: inline-flex; align-items: center; gap: 8px; background: #f1f5f9; padding: 5px 14px; border-radius: 60px; font-weight: 500; font-size: 0.7rem; color: #1e5f7a; text-decoration: none; margin-bottom: 1rem; }
+    .brand-group { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; margin: 0.3rem 0 0.8rem; }
+    .legend { display: flex; justify-content: center; gap: 1rem; margin: 0.5rem 0 1.2rem; background: rgba(255,255,255,0.85); backdrop-filter: blur(12px); padding: 0.4rem 0.8rem; border-radius: 60px; width: fit-content; }
+    .dot { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; font-size: 0.7rem; padding: 3px 10px; border-radius: 40px; background: white; }
+    .dot span { width: 10px; height: 10px; border-radius: 20px; display: inline-block; }
+    .v { cursor: pointer; display: inline-block; font-weight: 600; border-radius: 10px; padding: 0 2px; transition: background 0.1s; }
+    .v.b1 { background: rgba(230, 180, 34, 0.12); border-bottom: 1.5px solid var(--b1-color); }
+    .v.b2 { background: rgba(44, 156, 110, 0.1); border-bottom: 1.5px solid var(--b2-color); }
+    .v.c1 { background: rgba(212, 92, 140, 0.1); border-bottom: 1.5px solid var(--c1-color); }
+    .v.c2 { background: rgba(155, 89, 182, 0.1); border-bottom: 1.5px solid var(--c2-color); }
+    .dynamic-tooltip { position: fixed; z-index: 10000; background: #1e2f3c; color: #f0f3f8; border-radius: 20px; padding: 12px 16px; width: 300px; max-width: 85vw; font-size: 0.75rem; line-height: 1.45; box-shadow: 0 15px 30px rgba(0,0,0,0.3); pointer-events: none; backdrop-filter: blur(4px); border: 1px solid rgba(255,255,255,0.1); }
+    .dynamic-tooltip b { color: #f7d44a; display: block; margin-bottom: 5px; }
+    .dynamic-tooltip .synonym { margin-top: 6px; border-top: 1px solid rgba(255,255,255,0.2); padding-top: 5px; color: #b9e6c9; }
+    p { font-family: 'Merriweather', serif; font-size: 0.75rem; line-height: 1.65; margin-bottom: 0.9rem; text-align: justify; }
+    .section-letter { font-weight: 800; background: #eaf8f2; display: inline-block; padding: 2px 8px; border-radius: 20px; font-size: 0.7rem; margin-right: 8px; color: #2c6e5c; }
+    .italic-sub { font-style: italic; font-size: 0.75rem; color: #4a627a; margin-bottom: 1rem; border-left: 3px solid #2c6e5c; padding-left: 12px; }
+    .vocab-table { width: 100%; border-collapse: collapse; margin: 2rem 0 1rem; background: white; border-radius: 24px; overflow: hidden; box-shadow: 0 8px 20px rgba(0,0,0,0.06); font-size: 0.7rem; }
+    .vocab-table th { background: linear-gradient(135deg, #1f3e48, #2c5a6e); color: white; padding: 10px 8px; }
+    .vocab-table td { padding: 8px; border-bottom: 1px solid #eef2f8; }
+    .level-badge { display: inline-block; padding: 2px 8px; border-radius: 20px; font-size: 0.6rem; font-weight: 600; margin-left: 6px; color: white; }
+    /* quiz styles (identical to original) */
+    .quiz-card { background: white; border-radius: 22px; margin-bottom: 24px; padding: 1.1rem 1.3rem; box-shadow: 0 8px 20px rgba(0,0,0,0.04); border: 1px solid #eef2f8; }
+    .section-title { font-weight: 700; font-size: 0.9rem; margin-bottom: 0.8rem; color: #1f3e48; border-left: 4px solid #2c6e5c; padding-left: 10px; }
+    .matching-table { width: 100%; border-collapse: collapse; margin: 0.8rem 0; font-size: 0.7rem; }
+    .matching-table th, .matching-table td { border: 1px solid #e2e9f0; padding: 8px 4px; text-align: center; }
+    .matching-table th:first-child, .matching-table td:first-child { text-align: left; background: #fefaf0; }
+    .radio-cell input { width: 16px; height: 16px; accent-color: #2c6e5c; }
+    .people-match-item { display: flex; align-items: flex-start; margin-bottom: 14px; gap: 10px; flex-wrap: wrap; }
+    .people-statement { flex: 3; font-size: 0.75rem; background: #faf9fe; padding: 6px 12px; border-radius: 18px; }
+    .people-select { width: 80px; padding: 6px; border-radius: 40px; border: 1px solid #cbd5e1; font-size: 0.7rem; }
+    .summary-input { display: inline-block; width: 130px; margin: 0 5px; }
+    .summary-input input { width: 100%; padding: 5px 8px; font-size: 0.7rem; border-radius: 40px; border: 1.5px solid #d0dae5; text-align: center; }
+    .btn-submit { background: #2c6e5c; color: white; border: none; padding: 10px 18px; border-radius: 44px; font-weight: 700; font-size: 0.75rem; cursor: pointer; width: 100%; margin-top: 12px; }
+    .btn-submit:hover { background: #1e5a48; }
+    .score-area { background: linear-gradient(105deg, #1f3e48, #17323b); border-radius: 40px; padding: 10px 18px; margin-bottom: 22px; display: flex; justify-content: space-between; align-items: center; color: white; font-weight: 600; }
+    .reset-quiz { background: rgba(255,255,245,0.2); border: none; color: white; border-radius: 40px; padding: 5px 14px; cursor: pointer; }
+    .explanation-box { background: #eef2f9; border-radius: 16px; padding: 10px 14px; font-size: 0.7rem; margin-top: 10px; border-left: 4px solid #2c6e5c; display: none; line-height: 1.5; }
+    .explanation-box.show { display: block; }
+    @media (max-width: 950px) { body { overflow: auto; height: auto; } .dashboard { flex-direction: column; } .reading-section, .quiz-section { width: 100%; height: auto; } }
+  </style>
+</head>
+<body>
+<div class="dashboard">
+  <!-- LEFT: READING PASSAGE (all requested vocabulary highlighted) -->
+  <div class="reading-section">
+    <div>
+      <h1><i class="fas fa-skull"></i> The discovery of a baby mammoth</h1>
+      <div class="brand-group">
+        <a href="https://www.facebook.com/nvtielts/" class="brand-link" target="_blank"><i class="fab fa-facebook"></i> Nguyễn Văn Thắng - Academic Reading</a>
+        <span class="badge-passage"><i class="fas fa-paragraph"></i> 6 paragraphs (A–F)</span>
+      </div>
+      <div class="legend">
+        <div class="dot"><span style="background: var(--b1-color);"></span> B1</div>
+        <div class="dot"><span style="background: var(--b2-color);"></span> B2</div>
+        <div class="dot"><span style="background: var(--c1-color);"></span> C1</div>
+        <div class="dot"><span style="background: var(--c2-color);"></span> C2</div>
+      </div>
+      <div class="italic-sub">A near-perfect frozen mammoth offers <span class="v b2" data-word="clue" data-level="b2">clues</span> to a great <span class="v b2" data-word="vanish" data-level="b2">vanished</span> species</div>
+
+      <!-- Paragraph A -->
+      <p><strong class="section-letter">A.</strong> On a May morning in 2007, on the Yamal Peninsula in northwestern Siberia, a Nenets <span class="v b2" data-word="reindeer" data-level="b2">reindeer</span> <span class="v b2" data-word="herder" data-level="b2">herder</span> named Yuri Khudi stood on a <span class="v b2" data-word="sandbar" data-level="b2">sandbar</span> on the Yuribey River, looking carefully at a <span class="v c1" data-word="diminutive" data-level="c1">diminutive</span> <span class="v b2" data-word="corpse" data-level="b2">corpse</span>. Although he'd never seen such an animal before, Khudi had seen many <span class="v b2" data-word="mammoth tusk" data-level="b2">mammoth tusks</span>, the thick <span class="v b2" data-word="corkscrew shaft" data-level="b2">corkscrew shafts</span> that his people found each summer, and this persuaded him the corpse was a baby mammoth. It was <span class="v b2" data-word="eerily" data-level="b2">eerily</span> well preserved. <span class="v b1" data-word="Apart from" data-level="b1">Apart from</span> its missing hair and toenails, it was perfectly <span class="v b2" data-word="intact" data-level="b2">intact</span>. Khudi realised the find might be significant and he knew he couldn't just return home and forget about it. He therefore decided to travel to the small town of Yar Sale to <span class="v b2" data-word="consult" data-level="b2">consult</span> an old friend named Kirill Serotetto. His friend took him to meet the director of the local museum, who persuaded the local authorities to fly Khudi and Serotetto back to the Yuribey River to collect the baby mammoth.</p>
+
+      <!-- Paragraph B -->
+      <p><strong class="section-letter">B.</strong> Mammoths became extinct between 14,000 and 10,000 years ago and since the extinctions <span class="v c1" data-word="coincide" data-level="c1">coincided</span> with the end of the most recent Ice age, many researchers believe that the primary cause of the great die-off was the <span class="v b2" data-word="sharp rise" data-level="b2">sharp rise</span> in temperature, which dramatically <span class="v b2" data-word="alter" data-level="b2">altered</span> the vegetation. "We have strong evidence that the temperature rise played a significant part in their extinction," says Adrian Lister, a <span class="v c1" data-word="palaeontologist" data-level="c1">palaeontologist</span> and mammoth expert at London's Natural History Museum. "In Eurasia, the timing of the two events matches closely." The extinctions also coincided, however, with the arrival of modern humans. In addition to <span class="v b2" data-word="exploit" data-level="b2">exploiting</span> mammoths for food, they used their bones and tusks to make <span class="v b1" data-word="weapons" data-level="b1">weapons</span>, tools, and even <span class="v b2" data-word="dwelling" data-level="b2">dwellings</span>. Some scientists believe humans were as much to <span class="v b1" data-word="blame" data-level="b1">blame</span> as the temperature rise for the great die-off. Some say they caused it.</p>
+
+      <!-- Paragraph C -->
+      <p><strong class="section-letter">C.</strong> The body of the baby mammoth was <span class="v b2" data-word="eventual" data-level="b2">eventually</span> sent to the St Petersburg Zoological Museum in Russia. Alexei Tikhonov, the museum's director, was one of the first scientists to view the baby, a female. According to Tikhonov, Khudi had rescued "the best preserved mammoth to come down to us from the Ice Age," and he gratefully named her Lyuba, after Khudi's wife. Tikhonov knew that no one would be more excited by the find than Dan Fisher, an American colleague at the University of Michigan who had spent 30 years researching the lives of mammoths. Tikhonov invited Fisher, along with Bernard Buigues, a French mammoth hunter, to come and view the baby mammoth. Fisher and Buigues had examined other <span class="v b2" data-word="specimen" data-level="b2">specimens</span> together, including <span class="v b1" data-word="infant" data-level="b1">infants</span>, but these had been in a <span class="v b2" data-word="relatively" data-level="b2">relatively</span> poor state. Lyuba was another story <span class="v b1" data-word="entire" data-level="b1">entirely</span>, other than the missing hair and toenails, the only <span class="v b2" data-word="flaw" data-level="b2">flaw</span> in her pristine appearance was a curious <span class="v b1" data-word="dent" data-level="b1">dent</span> above her <span class="v b1" data-word="trunk" data-level="b1">trunk</span>.</p>
+
+      <!-- Paragraph D -->
+      <p><strong class="section-letter">D.</strong> Fisher was particularly excited about one specific part of Lyuba's anatomy: her milk tusks. Through his career, Fisher has taken hundreds of tusk samples. Most of these came from the Great Lakes region of North America, and his research showed that these animals continued to <span class="v b2" data-word="thrive" data-level="b2">thrive</span>, despite the late Pleistocene temperature change. On the other hand, the Pleistocene <span class="v b2" data-word="era" data-level="b2">era</span>: the time between <span class="v b1" data-word="roughly" data-level="b1">roughly</span> 2.6 million years ago and 10,000 years ago. To Fisher the tusks often revealed <span class="v b2" data-word="telltale evidence" data-level="b2">telltale evidence</span> of human hunting. His samples frequently came from animals that had died in the autumn, when they should have been at their <span class="v b2" data-word="peak" data-level="b2">peak</span> after summer <span class="v b2" data-word="graze" data-level="b2">grazing</span>, and less likely to die of natural causes, but also when humans would have been most <span class="v b1" data-word="eager" data-level="b1">eager</span> to <span class="v b2" data-word="stockpile" data-level="b2">stockpile</span> meat for the coming winter. He has done limited work in Siberia, but his analysis of tusks from Wrangel Island, off the coast of Siberia, suggests the same conclusion.</p>
+
+      <!-- Paragraph E -->
+      <p><strong class="section-letter">E.</strong> In December 2007, Buigues arranged for the <span class="v b2" data-word="specimen" data-level="b2">specimen</span> to be transported to Japan to <span class="v b2" data-word="undergo" data-level="b2">undergo</span> a CT scan by Naoki Suzuki of the Jikei University School of Medicine. The test confirmed her skeleton was undamaged, and her internal organs seemed largely intact. It also showed that the end of her trunk, and her throat, mouth, and windpipe were filled with dense <span class="v b2" data-word="sediment" data-level="b2">sediment</span>. Six months later, in a laboratory in St Petersburg, Fisher, Buigues, Suzuki, Tikhonov and other colleagues began a three-day series of tests on Lyuba. During these, Fisher noted a dense mix of clay and sand in her trunk, mouth and throat, which had been indicated earlier by the scan. In fact, the sediment in Lyuba's trunk was packed so tightly that Fisher saw it as a possible explanation for the dent above her trunk. If she was <span class="v b2" data-word="frantically" data-level="b2">frantically</span> fighting for breath and <span class="v b2" data-word="inhale" data-level="b2">inhaled</span> <span class="v c1" data-word="convulsively" data-level="c1">convulsively</span>, perhaps <span class="v c1" data-word="a partial vacuum" data-level="c1">a partial vacuum</span> was created in the base of her trunk, which would have flattened surrounding soft tissue. To Fisher, the circumstances of Lyuba's death were clear: she had <span class="v c1" data-word="asphyxiate" data-level="c1">asphyxiated</span>. Suzuki, however, proposed a different <span class="v b2" data-word="interpretation" data-level="b2">interpretation</span>, seeing more evidence for <span class="v b2" data-word="drowning" data-level="b2">drowning</span> than asphyxiation.</p>
+
+      <!-- Paragraph F -->
+      <p><strong class="section-letter">F.</strong> Studies are <span class="v b2" data-word="ongoing" data-level="b2">ongoing</span>, but Lyuba has begun to shed the secrets of her short life and some clues to the fate of her kind. Her good general health was shown in the record of her <span class="v b2" data-word="dental" data-level="b2">dental</span> development, a confirmation for Fisher that dental research is useful for evaluating health and thus key to investigating the causes of mammoth extinction. Analysis of her well-preserved DNA has revealed that she belonged to a <span class="v b2" data-word="distinct" data-level="b2">distinct</span> population of <em>Mammuthus primigenius</em> and that, soon after her time, another population migrating to Siberia from North America would take their place. Finally, Lyuba's <span class="v c1" data-word="premolar" data-level="c1">premolars</span> and tusks revealed that she had been born in late spring and was only a month old when she died.</p>
+
+      <!-- Vocabulary Table -->
+      <table class="vocab-table" id="vocabTable">
+        <thead><tr><th>📖 Word</th><th>🔊 IPA</th><th>🇻🇳 Meaning</th><th>🔁 Synonym(s)</th></tr></thead>
+        <tbody id="vocab-table-body"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- RIGHT: QUIZ SECTION (original questions 14–26 with DETAILED explanations) -->
+  <div class="quiz-section">
+    <div class="score-area">
+      <span><i class="fas fa-chart-line"></i> IELTS READING SCORE</span>
+      <span id="scoreDisplay">0 / 13</span>
+      <button class="reset-quiz" id="resetQuizBtn"><i class="fas fa-sync-alt"></i> Reset</button>
+    </div>
+    <div id="quiz-container">
+      <!-- Questions 14-18: Matching paragraph to information -->
+      <div class="quiz-card">
+        <div class="section-title">📌 Questions 14–18</div>
+        <div style="background:#f0f4fa; padding:10px; border-radius:18px; margin-bottom:14px; font-size:0.7rem;">
+          Reading Passage has six paragraphs, <strong>A–F</strong>. Which paragraph contains the following information?<br>
+          Write the correct letter, <strong>A–F</strong>, in boxes 14-18.
+        </div>
+        <table class="matching-table">
+          <thead><tr><th>Question</th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th></tr></thead>
+          <tbody>
+            <tr><td><strong>14.</strong> Similarities between studies of mammoth remains from different parts of the world.</td>
+                <td class="radio-cell"><input type="radio" name="q14" value="A"></td><td class="radio-cell"><input type="radio" name="q14" value="B"></td>
+                <td class="radio-cell"><input type="radio" name="q14" value="C"></td><td class="radio-cell"><input type="radio" name="q14" value="D"></td>
+                <td class="radio-cell"><input type="radio" name="q14" value="E"></td><td class="radio-cell"><input type="radio" name="q14" value="F"></td>
+            </tr><tr><td colspan="7"><div id="exp-14" class="explanation-box"></div></td></tr>
+            <tr><td><strong>15.</strong> Details of the uses to which mammoth body parts were put.</td>
+                <td class="radio-cell"><input type="radio" name="q15" value="A"></td><td class="radio-cell"><input type="radio" name="q15" value="B"></td>
+                <td class="radio-cell"><input type="radio" name="q15" value="C"></td><td class="radio-cell"><input type="radio" name="q15" value="D"></td>
+                <td class="radio-cell"><input type="radio" name="q15" value="E"></td><td class="radio-cell"><input type="radio" name="q15" value="F"></td>
+             </tr><tr><td colspan="7"><div id="exp-15" class="explanation-box"></div></td></tr>
+            <tr><td><strong>16.</strong> A theory that accounts for the damage to Lyuba's face.</td>
+                <td class="radio-cell"><input type="radio" name="q16" value="A"></td><td class="radio-cell"><input type="radio" name="q16" value="B"></td>
+                <td class="radio-cell"><input type="radio" name="q16" value="C"></td><td class="radio-cell"><input type="radio" name="q16" value="D"></td>
+                <td class="radio-cell"><input type="radio" name="q16" value="E"></td><td class="radio-cell"><input type="radio" name="q16" value="F"></td>
+             </tr><tr><td colspan="7"><div id="exp-16" class="explanation-box"></div></td></tr>
+            <tr><td><strong>17.</strong> An explanation of how an individual was able to identify a small corpse.</td>
+                <td class="radio-cell"><input type="radio" name="q17" value="A"></td><td class="radio-cell"><input type="radio" name="q17" value="B"></td>
+                <td class="radio-cell"><input type="radio" name="q17" value="C"></td><td class="radio-cell"><input type="radio" name="q17" value="D"></td>
+                <td class="radio-cell"><input type="radio" name="q17" value="E"></td><td class="radio-cell"><input type="radio" name="q17" value="F"></td>
+             </tr><tr><td colspan="7"><div id="exp-17" class="explanation-box"></div></td></tr>
+            <tr><td><strong>18.</strong> A comparison between Lyuba and other young mammoth corpses.</td>
+                <td class="radio-cell"><input type="radio" name="q18" value="A"></td><td class="radio-cell"><input type="radio" name="q18" value="B"></td>
+                <td class="radio-cell"><input type="radio" name="q18" value="C"></td><td class="radio-cell"><input type="radio" name="q18" value="D"></td>
+                <td class="radio-cell"><input type="radio" name="q18" value="E"></td><td class="radio-cell"><input type="radio" name="q18" value="F"></td>
+             </tr><tr><td colspan="7"><div id="exp-18" class="explanation-box"></div></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Questions 19-23: Matching people -->
+      <div class="quiz-card">
+        <div class="section-title">👥 Questions 19–23</div>
+        <div style="background:#f0f4fa; padding:10px; border-radius:18px; margin-bottom:14px; font-size:0.7rem;">
+          Look at the following statements and the list of people below.<br>
+          Match each statement with the correct person, <strong>A–G</strong>.<br>
+          Write the correct letter in boxes 19-23.<br><br>
+          <strong>List of People</strong><br>
+          A. Yuri Khudi &nbsp;&nbsp; B. Kirill Serotetto &nbsp;&nbsp; C. Adrian Lister &nbsp;&nbsp; D. Alexei Tikhonov &nbsp;&nbsp;
+          E. Dan Fisher &nbsp;&nbsp; F. Bernard Buigues &nbsp;&nbsp; G. Naoki Suzuki<br>
+          <em>NB You may use any letter more than once.</em>
+        </div>
+        <div id="people-matching">
+          <div class="people-match-item"><div class="people-statement"><strong>19.</strong> The indications are that mammoths died as a result of climate change.</div>
+          <select class="people-select" data-q="19"><option value="">—</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option></select></div><div id="exp-19" class="explanation-box"></div>
+          <div class="people-match-item"><div class="people-statement"><strong>20.</strong> Teeth analysis is important in discovering why mammoths died out.</div>
+          <select class="people-select" data-q="20"><option value="">—</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option></select></div><div id="exp-20" class="explanation-box"></div>
+          <div class="people-match-item"><div class="people-statement"><strong>21.</strong> The corpse of the baby mammoth is in better condition than any other that has been discovered.</div>
+          <select class="people-select" data-q="21"><option value="">—</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option></select></div><div id="exp-21" class="explanation-box"></div>
+          <div class="people-match-item"><div class="people-statement"><strong>22.</strong> It would be a mistake to ignore the baby mammoth's discovery, because of its potential importance.</div>
+          <select class="people-select" data-q="22"><option value="">—</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option></select></div><div id="exp-22" class="explanation-box"></div>
+          <div class="people-match-item"><div class="people-statement"><strong>23.</strong> Mammoths often died at a time of year when they should have been in good physical condition.</div>
+          <select class="people-select" data-q="23"><option value="">—</option><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option><option value="E">E</option><option value="F">F</option><option value="G">G</option></select></div><div id="exp-23" class="explanation-box"></div>
+        </div>
+      </div>
+
+      <!-- Questions 24-26: Sentence completion -->
+      <div class="quiz-card">
+        <div class="section-title">📝 Questions 24–26</div>
+        <div style="background:#f0f4fa; padding:10px; border-radius:18px; margin-bottom:14px; font-size:0.7rem;">
+          Complete the sentences below.<br>
+          Choose <strong>NO MORE THAN TWO WORDS</strong> from the passage for each answer.<br>
+          Write your answers in boxes 24-26.
+        </div>
+        <p><strong>24.</strong> Some researchers say that a marked rise in temperature impacted on mammoths by changing the type of 
+          <span class="summary-input"><input type="text" id="inp-24" placeholder="24"></span> available.</p>
+        <p><strong>25.</strong> Fisher concluded that many of the mammoth tusks he looked at displayed signs of 
+          <span class="summary-input"><input type="text" id="inp-25" placeholder="25"></span>.</p>
+        <p><strong>26.</strong> Not long after Lyuba's death, the <em>Mammuthus primigenius</em> group she belonged to was replaced by another group that came from 
+          <span class="summary-input"><input type="text" id="inp-26" placeholder="26"></span>.</p>
+        <div id="exp-summary-24-26" class="explanation-box"></div>
+      </div>
+      <button id="submitBtn" class="btn-submit">✅ Check Answers & Show Explanations</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  // ========== VOCABULARY DATABASE ==========
+  const vocabulary = [
+    {w:"clue",lvl:"b2",en:"piece of evidence",vn:"manh mối",syn:"hint, indication",ipa:"/kluː/"},
+    {w:"vanish",lvl:"b2",en:"disappear",vn:"biến mất",syn:"disappear, fade",ipa:"/ˈvæn.ɪʃ/"},
+    {w:"diminutive",lvl:"c1",en:"very small",vn:"nhỏ bé",syn:"tiny, miniature",ipa:"/dɪˈmɪn.jə.tɪv/"},
+    {w:"corpse",lvl:"b2",en:"dead body",vn:"xác chết",syn:"cadaver",ipa:"/kɔːps/"},
+    {w:"intact",lvl:"b2",en:"undamaged",vn:"nguyên vẹn",syn:"whole",ipa:"/ɪnˈtækt/"},
+    {w:"coincide",lvl:"c1",en:"happen at same time",vn:"trùng khớp",syn:"concur",ipa:"/ˌkəʊ.ɪnˈsaɪd/"},
+    {w:"alter",lvl:"b2",en:"change",vn:"thay đổi",syn:"modify",ipa:"/ˈɔːl.tər/"},
+    {w:"exploit",lvl:"b2",en:"use for advantage",vn:"khai thác",syn:"utilize",ipa:"/ɪkˈsplɔɪt/"},
+    {w:"dwelling",lvl:"b2",en:"place to live",vn:"nơi ở",syn:"residence",ipa:"/ˈdwel.ɪŋ/"},
+    {w:"blame",lvl:"b1",en:"hold responsible",vn:"đổ lỗi",syn:"accuse",ipa:"/bleɪm/"},
+    {w:"eventual",lvl:"b2",en:"final",vn:"cuối cùng",syn:"ultimate",ipa:"/ɪˈven.tʃu.əl/"},
+    {w:"infant",lvl:"b1",en:"very young child",vn:"trẻ sơ sinh",syn:"baby",ipa:"/ˈɪn.fənt/"},
+    {w:"relatively",lvl:"b2",en:"in comparison",vn:"tương đối",syn:"comparatively",ipa:"/ˈrel.ə.tɪv.li/"},
+    {w:"entire",lvl:"b1",en:"whole",vn:"toàn bộ",syn:"total",ipa:"/ɪnˈtaɪər/"},
+    {w:"flaw",lvl:"b2",en:"imperfection",vn:"khiếm khuyết",syn:"defect",ipa:"/flɔː/"},
+    {w:"thrive",lvl:"b2",en:"grow vigorously",vn:"phát triển mạnh",syn:"flourish",ipa:"/θraɪv/"},
+    {w:"sediment",lvl:"b2",en:"settled matter",vn:"trầm tích",syn:"deposit",ipa:"/ˈsed.ɪ.mənt/"},
+    {w:"dent",lvl:"b1",en:"hollow",vn:"vết lõm",syn:"indentation",ipa:"/dent/"},
+    {w:"inhale",lvl:"b2",en:"breathe in",vn:"hít vào",syn:"inspire",ipa:"/ɪnˈheɪl/"},
+    {w:"interpretation",lvl:"b2",en:"explanation",vn:"giải thích",syn:"analysis",ipa:"/ɪnˌtɜː.prəˈteɪ.ʃən/"},
+    {w:"dental",lvl:"b2",en:"relating to teeth",vn:"thuộc về răng",syn:"oral",ipa:"/ˈden.təl/"},
+    {w:"reindeer",lvl:"b2",en:"arctic deer",vn:"tuần lộc",syn:"caribou",ipa:"/ˈreɪn.dɪər/"},
+    {w:"herder",lvl:"b2",en:"person who tends animals",vn:"người chăn nuôi",syn:"shepherd",ipa:"/ˈhɜː.dər/"},
+    {w:"sandbar",lvl:"b2",en:"ridge of sand in river",vn:"bãi cát ngầm",syn:"sandbank",ipa:"/ˈsænd.bɑːr/"},
+    {w:"mammoth tusk",lvl:"b2",en:"long tooth of mammoth",vn:"ngà voi ma mút",syn:"ivory tusk",ipa:"phrase"},
+    {w:"corkscrew shaft",lvl:"b2",en:"spiral-shaped rod",vn:"trục xoắn",syn:"spiral stem",ipa:"phrase"},
+    {w:"eerily",lvl:"b2",en:"strangely",vn:"kỳ lạ",syn:"uncannily",ipa:"/ˈɪə.rɪ.li/"},
+    {w:"Apart from",lvl:"b1",en:"except for",vn:"ngoại trừ",syn:"excluding",ipa:"phrase"},
+    {w:"consult",lvl:"b2",en:"seek advice",vn:"tham khảo",syn:"confer",ipa:"/kənˈsʌlt/"},
+    {w:"sharp rise",lvl:"b2",en:"sudden increase",vn:"sự gia tăng đột ngột",syn:"surge",ipa:"phrase"},
+    {w:"palaeontologist",lvl:"c1",en:"fossil scientist",vn:"nhà cổ sinh vật học",syn:"fossil expert",ipa:"/ˌpæl.i.ɒnˈtɒl.ə.dʒɪst/"},
+    {w:"weapons",lvl:"b1",en:"instruments for fighting",vn:"vũ khí",syn:"arms",ipa:"/ˈwep.ənz/"},
+    {w:"trunk",lvl:"b1",en:"elephant's long nose",vn:"vòi voi",syn:"proboscis",ipa:"/trʌŋk/"},
+    {w:"era",lvl:"b2",en:"long period",vn:"kỷ nguyên",syn:"age",ipa:"/ˈɪə.rə/"},
+    {w:"roughly",lvl:"b1",en:"approximately",vn:"khoảng",syn:"about",ipa:"/ˈrʌf.li/"},
+    {w:"telltale evidence",lvl:"b2",en:"revealing proof",vn:"bằng chứng tiết lộ",syn:"indicative sign",ipa:"phrase"},
+    {w:"peak",lvl:"b2",en:"highest point",vn:"đỉnh cao",syn:"summit",ipa:"/piːk/"},
+    {w:"graze",lvl:"b2",en:"eat grass",vn:"gặm cỏ",syn:"pasture",ipa:"/ɡreɪz/"},
+    {w:"eager",lvl:"b1",en:"enthusiastic",vn:"háo hức",syn:"keen",ipa:"/ˈiː.ɡər/"},
+    {w:"stockpile",lvl:"b2",en:"accumulate",vn:"tích trữ",syn:"hoard",ipa:"/ˈstɒk.paɪl/"},
+    {w:"specimen",lvl:"b2",en:"sample",vn:"mẫu vật",syn:"example",ipa:"/ˈspes.ɪ.mən/"},
+    {w:"undergo",lvl:"b2",en:"experience",vn:"trải qua",syn:"endure",ipa:"/ˌʌn.dəˈɡəʊ/"},
+    {w:"frantically",lvl:"b2",en:"wildly",vn:"điên cuồng",syn:"hectically",ipa:"/ˈfræn.tɪ.kəl.i/"},
+    {w:"convulsively",lvl:"c1",en:"with spasms",vn:"co giật",syn:"jerkingly",ipa:"/kənˈvʌl.sɪv.li/"},
+    {w:"a partial vacuum",lvl:"c1",en:"reduced pressure area",vn:"chân không một phần",syn:"partial void",ipa:"phrase"},
+    {w:"asphyxiate",lvl:"c1",en:"suffocate",vn:"ngạt thở",syn:"smother",ipa:"/əsˈfɪk.si.eɪt/"},
+    {w:"drowning",lvl:"b2",en:"death by submersion",vn:"chết đuối",syn:"submersion",ipa:"/ˈdraʊ.nɪŋ/"},
+    {w:"ongoing",lvl:"b2",en:"continuing",vn:"đang diễn ra",syn:"continuing",ipa:"/ˈɒnˌɡəʊ.ɪŋ/"},
+    {w:"distinct",lvl:"b2",en:"clearly different",vn:"riêng biệt",syn:"separate",ipa:"/dɪˈstɪŋkt/"},
+    {w:"premolar",lvl:"c1",en:"tooth type",vn:"răng hàm nhỏ",syn:"bicuspid",ipa:"/priːˈməʊ.lər/"}
+  ];
+
+  // Build vocab table
+  const tbodyElem = document.getElementById("vocab-table-body");
+  if(tbodyElem) {
+    vocabulary.forEach(item => {
+      const badge = `<span class="level-badge" style="background:var(--${item.lvl}-color);">${item.lvl.toUpperCase()}</span>`;
+      tbodyElem.innerHTML += `<tr><td class="word-cell"><b style="color:var(--${item.lvl}-color)">${item.w}</b> ${badge}</td><td><i>${item.ipa}</i></td><td><b>${item.vn}</b></td><td>${item.syn}</td></tr>`;
+    });
+  }
+
+  // Tooltip + speech
+  let activeTooltip = null, hideTimeout = null;
+  function getTooltipContent(wordKey) {
+    const entry = vocabulary.find(v => v.w.toLowerCase() === wordKey.toLowerCase());
+    if(entry) return `<b>📌 ${entry.w} (${entry.lvl.toUpperCase()})</b><i>${entry.ipa}</i><br>🇬🇧 ${entry.en}<br>🇻🇳 ${entry.vn}<div class="synonym">🔁 Synonyms: ${entry.syn}</div>`;
+    return `<b>🔍 ${wordKey}</b><br>Academic term`;
+  }
+  function createTooltip(content, target) {
+    const rect = target.getBoundingClientRect();
+    const div = document.createElement('div'); div.className = 'dynamic-tooltip'; div.innerHTML = content;
+    document.body.appendChild(div);
+    const tr = div.getBoundingClientRect();
+    let top = rect.top - tr.height - 10, left = rect.left + rect.width/2 - tr.width/2;
+    if(top < 10) top = rect.bottom + 10;
+    if(left < 10) left = 10;
+    if(left + tr.width > window.innerWidth - 10) left = window.innerWidth - tr.width - 10;
+    div.style.top = `${top}px`; div.style.left = `${left}px`;
+    return div;
+  }
+  function showTooltip(e) {
+    const target = e.currentTarget;
+    const word = target.getAttribute('data-word');
+    if(!word) return;
+    if(hideTimeout) clearTimeout(hideTimeout);
+    if(activeTooltip) activeTooltip.remove();
+    activeTooltip = createTooltip(getTooltipContent(word), target);
+  }
+  function hideTooltip() {
+    if(hideTimeout) clearTimeout(hideTimeout);
+    hideTimeout = setTimeout(() => { if(activeTooltip){ activeTooltip.remove(); activeTooltip=null; } }, 150);
+  }
+  document.querySelectorAll('.v').forEach(el => {
+    el.addEventListener('mouseenter', showTooltip);
+    el.addEventListener('mouseleave', hideTooltip);
+    const word = el.getAttribute('data-word');
+    if(word) el.addEventListener('click', (e) => { e.stopPropagation(); window.speechSynthesis.cancel(); let u = new SpeechSynthesisUtterance(word); u.lang='en-GB'; window.speechSynthesis.speak(u); });
+  });
+
+  // ========== QUIZ LOGIC with DETAILED EXPLANATIONS ==========
+  const CORRECT = { q14:"D", q15:"B", q16:"E", q17:"A", q18:"C", q19:"C", q20:"E", q21:"D", q22:"A", q23:"E", q24:"vegetation", q25:"human hunting", q26:"north america" };
+  
+  // Detailed explanation texts (including exact location clues)
+  const detailedExp = {
+    q14: "🔹 <strong>Paragraph D</strong> describes Fisher analysing mammoth tusks from the Great Lakes region (North America) and also from Wrangel Island (Siberia), reaching similar conclusions about human hunting. This shows 'similarities between studies from different parts of the world'.",
+    q15: "🔹 <strong>Paragraph B</strong> explicitly states that humans used mammoth bones and tusks to make 'weapons, tools, and even dwellings'. This directly gives 'details of the uses of mammoth body parts'.",
+    q16: "🔹 <strong>Paragraph E</strong> presents Fisher's theory: tightly packed sediment in Lyuba's trunk caused a partial vacuum when she inhaled convulsively, flattening soft tissue and creating the dent above her trunk. This is the 'theory accounting for damage to Lyuba's face'.",
+    q17: "🔹 <strong>Paragraph A</strong> explains that Yuri Khudi identified the small corpse as a baby mammoth because he had seen many mammoth tusks before – 'the thick corkscrew shafts that his people found each summer' – which persuaded him. This shows 'how an individual identified a small corpse'.",
+    q18: "🔹 <strong>Paragraph C</strong> directly compares Lyuba with other infant mammoth specimens: Fisher and Buigues had examined other infants 'in a relatively poor state', but Lyuba was 'another story entirely' – 'the best preserved mammoth'. This is a clear 'comparison between Lyuba and other young mammoth corpses'.",
+    q19: "🔹 <strong>Adrian Lister (C)</strong> states in paragraph B: 'We have strong evidence that the temperature rise played a significant part in their extinction.' He directly attributes mammoth death to climate change.",
+    q20: "🔹 <strong>Dan Fisher (E)</strong> says in paragraph F: 'dental development, a confirmation for Fisher that dental research is useful for evaluating health and thus key to investigating the causes of mammoth extinction.' Teeth analysis is his focus.",
+    q21: "🔹 <strong>Alexei Tikhonov (D)</strong> in paragraph C calls Lyuba 'the best preserved mammoth to come down to us from the Ice Age', meaning no other discovered mammoth is in better condition.",
+    q22: "🔹 <strong>Yuri Khudi (A)</strong> in paragraph A 'realised the find might be significant and he knew he couldn't just return home and forget about it' – i.e., ignoring it would be a mistake due to its potential importance.",
+    q23: "🔹 <strong>Dan Fisher (E)</strong> in paragraph D notes that his samples 'frequently came from animals that had died in the autumn, when they should have been at their peak after summer grazing' – a time of good physical condition.",
+    q24: "🔹 <strong>Paragraph B</strong>: 'sharp rise in temperature, which dramatically altered the vegetation.' Therefore the correct answer is 'vegetation' (what changed).",
+    q25: "🔹 <strong>Paragraph D</strong>: 'To Fisher the tusks often revealed telltale evidence of human hunting.' So the signs were of 'human hunting'.",
+    q26: "🔹 <strong>Paragraph F</strong>: 'another population migrating to Siberia from North America would take their place.' The replacement came from 'North America'."
+  };
+
+  let submitted = false;
+  function getRadioValue(name) { let r = document.querySelector(`input[name="${name}"]:checked`); return r ? r.value : ""; }
+  function collectAnswers() {
+    return {
+      q14: getRadioValue("q14"), q15: getRadioValue("q15"), q16: getRadioValue("q16"), q17: getRadioValue("q17"), q18: getRadioValue("q18"),
+      q19: document.querySelector(`.people-select[data-q="19"]`)?.value || "",
+      q20: document.querySelector(`.people-select[data-q="20"]`)?.value || "",
+      q21: document.querySelector(`.people-select[data-q="21"]`)?.value || "",
+      q22: document.querySelector(`.people-select[data-q="22"]`)?.value || "",
+      q23: document.querySelector(`.people-select[data-q="23"]`)?.value || "",
+      q24: document.getElementById("inp-24")?.value.trim().toLowerCase() || "",
+      q25: document.getElementById("inp-25")?.value.trim().toLowerCase() || "",
+      q26: document.getElementById("inp-26")?.value.trim().toLowerCase() || ""
+    };
+  }
+  function getExplanation(qId, userAns, correctAns, type) {
+    let status = (userAns === correctAns) ? "✅ Correct" : "❌ Incorrect";
+    let details = detailedExp[qId] || "Refer to passage.";
+    if(type === "person") {
+      const map = {A:"Yuri Khudi",B:"Kirill Serotetto",C:"Adrian Lister",D:"Alexei Tikhonov",E:"Dan Fisher",F:"Bernard Buigues",G:"Naoki Suzuki"};
+      return `<strong>${status}</strong><br>Your choice: ${userAns || "none"} (${map[userAns] || ''})<br>Correct answer: ${correctAns} (${map[correctAns]})<br><br>📖 ${details}`;
+    }
+    if(type === "completion") {
+      return `<strong>${status}</strong><br>Your answer: "${userAns || 'blank'}"<br>Correct answer: "${correctAns}"<br><br>📖 ${details}`;
+    }
+    return `<strong>${status}</strong><br>Your answer: ${userAns || "none"}<br>Correct answer: ${correctAns}<br><br>📖 ${details}`;
+  }
+
+  function evaluateQuiz() {
+    if(submitted) return;
+    const user = collectAnswers();
+    let total = 0;
+    for(let i=14;i<=18;i++){ let q=`q${i}`; if(user[q]===CORRECT[q]) total++; let exp=document.getElementById(`exp-${i}`); if(exp){ exp.innerHTML=getExplanation(q, user[q], CORRECT[q], "para"); exp.classList.add("show"); } }
+    for(let i=19;i<=23;i++){ let q=`q${i}`; if(user[q]===CORRECT[q]) total++; let exp=document.getElementById(`exp-${i}`); if(exp){ exp.innerHTML=getExplanation(q, user[q], CORRECT[q], "person"); exp.classList.add("show"); } }
+    let compCorrect=0, sumHtml=`<strong>📖 Sentence completion (24–26) – Detailed explanations:</strong><br>`;
+    for(let i=24;i<=26;i++){ let q=`q${i}`, correct=CORRECT[q], ok=(user[q]===correct); if(ok) compCorrect++; sumHtml+=`<p><strong>${i}.</strong> Your: "${user[q]||'blank'}" → ${ok?'✓ Correct':'✗ Wrong (correct: '+correct+')'}</p>${detailedExp[q] ? `<div class="word-detail">📖 ${detailedExp[q]}</div>` : ''}`; }
+    total+=compCorrect;
+    let sumDiv=document.getElementById("exp-summary-24-26"); if(sumDiv){ sumDiv.innerHTML=sumHtml; sumDiv.classList.add("show"); }
+    document.getElementById("scoreDisplay").innerText=`${total} / 13`;
+    document.querySelectorAll('.quiz-section input, .quiz-section select, #submitBtn').forEach(el=>{ if(el.id!=='resetQuizBtn') el.disabled=true; });
+    submitted=true;
+  }
+  function resetQuiz(){
+    submitted=false;
+    for(let i=14;i<=18;i++){ document.querySelectorAll(`input[name="q${i}"]`).forEach(r=>r.checked=false); let exp=document.getElementById(`exp-${i}`); if(exp) exp.classList.remove("show"); }
+    for(let i=19;i<=23;i++){ let sel=document.querySelector(`.people-select[data-q="${i}"]`); if(sel) sel.value=""; let exp=document.getElementById(`exp-${i}`); if(exp) exp.classList.remove("show"); }
+    for(let i=24;i<=26;i++){ let inp=document.getElementById(`inp-${i}`); if(inp) inp.value=""; }
+    let sumDiv=document.getElementById("exp-summary-24-26"); if(sumDiv) sumDiv.classList.remove("show");
+    document.querySelectorAll('.quiz-section input, .quiz-section select, #submitBtn').forEach(el=>el.disabled=false);
+    document.getElementById("scoreDisplay").innerText="0 / 13";
+  }
+  document.getElementById("submitBtn")?.addEventListener("click", evaluateQuiz);
+  document.getElementById("resetQuizBtn")?.addEventListener("click", resetQuiz);
+</script>
+</body>
+</html>
